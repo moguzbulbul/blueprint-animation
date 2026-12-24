@@ -2,7 +2,7 @@
 
 A **Claude Design** skill that explains UX decisions as one continuous, step-by-step blueprint animation. Show a redesign from Before to After, or explain a single finished screen module by module.
 
-Created by **Oğuz** · [@moguzbulbul](https://x.com/moguzbulbul) · [oguz.design](https://oguz.design)
+Created by **Oğuz** · [@moguzbulbul](https://x.com/moguzbulbul) · [oguz.design](https://oguz.design) · [copytaste.ai](https://copytaste.ai)
 
 Inspired by [Arjun Mahesh](https://x.com/arjmahesh).
 
